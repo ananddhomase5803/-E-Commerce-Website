@@ -1,0 +1,54 @@
+body{
+    background-color: rgb(235, 230, 230);
+}
+#card{
+    display: flex;
+    margin: auto;
+    /* background: linear-gradient(rgb(177, 242, 253)); */
+    background-color: white;
+    height: auto;
+    width: 70%;
+    margin-bottom: 20px;
+    box-shadow: 5px 10px 8px 2px rgb(203, 206, 206);
+    border-radius: 8px;
+}
+
+#heading{
+    display: flex;
+    justify-content: center;
+}
+
+#image{
+    /* background-color: aqua; */
+    height: 300px;
+    width: 300px;
+}
+
+
+#details{
+    padding-top: 18px;
+    flex-basis: 48%;
+    font-size: 15px;
+
+}
+
+#rbtn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#removeBtn{
+    height: 35px;
+    width: 100px;
+    border: none;
+    outline: none;
+    background-color: orangered;
+    color: white;
+    border-radius: 5px;
+}
+#totalPrice{
+    margin-top: 40px;
+    margin-left: 40%;
+    /* background-color: aliceblue; */
+}
